@@ -1,0 +1,428 @@
+.editors-pick {
+  width: 100%;
+  background: white;
+  padding: 80px 20px;
+}
+
+.editors-pick-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 50px 0;
+  font-family: 'Arial', sans-serif;
+  letter-spacing: 2px;
+}
+
+.carousel-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.products-carousel {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  flex: 1;
+  padding: 10px 0;
+}
+
+.products-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid #333;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.nav-arrow:hover {
+  background: #333;
+  color: white;
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.nav-arrow-left {
+  left: -25px;
+}
+
+.nav-arrow-right {
+  right: -25px;
+}
+
+.nav-arrow svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.product-card {
+  flex: 0 0 auto;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.editors-pick .product-image {
+  width: 100% !important;
+  height: 350px !important;
+  position: relative !important;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.ep-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-image {  /* animate the container, not the image */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.05);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.2);
+}
+
+/* removed placeholder drawing in favor of real images */
+
+.bag-silhouette {
+  position: relative;
+  z-index: 2;
+}
+
+.bag-body {
+  width: 120px;
+  height: 140px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.bag-strap {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 15px;
+  border-radius: 7px;
+}
+
+.bag-handle {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 8px;
+  border-radius: 4px;
+}
+
+.bag-hardware {
+  position: absolute;
+  top: 30px;
+  right: 20px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+}
+
+/* Individual bag styles */
+.bag-1 {
+  background: linear-gradient(135deg, #d2b48c 0%, #bc9a6a 100%);
+}
+
+.bag-1 .bag-body {
+  background: #d2b48c;
+}
+
+.bag-1 .bag-strap {
+  background: #bc9a6a;
+}
+
+.bag-1 .bag-handle {
+  background: #bc9a6a;
+}
+
+.bag-1 .bag-hardware {
+  background: #8b4513;
+}
+
+.bag-2 {
+  background: linear-gradient(135deg, #8b4513 0%, #654321 100%);
+}
+
+.bag-2 .bag-body {
+  background: #8b4513;
+  width: 100px;
+  height: 120px;
+}
+
+.bag-2 .bag-strap {
+  background: #654321;
+  width: 70px;
+}
+
+.bag-2 .bag-handle {
+  background: #654321;
+  width: 50px;
+}
+
+.bag-2 .bag-hardware {
+  background: #ffd700;
+}
+
+.bag-3 {
+  background: linear-gradient(135deg, #f5deb3 0%, #daa520 100%);
+}
+
+.bag-3 .bag-body {
+  background: #f5deb3;
+  width: 110px;
+  height: 130px;
+}
+
+.bag-3 .bag-strap {
+  background: #333;
+  width: 75px;
+}
+
+.bag-3 .bag-handle {
+  background: #333;
+  width: 55px;
+}
+
+.bag-3 .bag-hardware {
+  background: #333;
+}
+
+.bag-4 {
+  background: linear-gradient(135deg, #333 0%, #222 100%);
+}
+
+.bag-4 .bag-body {
+  background: #333;
+  width: 100px;
+  height: 120px;
+}
+
+.bag-4 .bag-strap {
+  background: #222;
+  width: 70px;
+}
+
+.bag-4 .bag-handle {
+  background: #222;
+  width: 50px;
+}
+
+.bag-4 .bag-hardware {
+  background: #c0c0c0;
+}
+
+.bag-5 {
+  background: linear-gradient(135deg, #2f2f2f 0%, #1a1a1a 100%);
+}
+
+.bag-5 .bag-body {
+  background: #2f2f2f;
+  width: 130px;
+  height: 160px;
+  border-radius: 12px;
+}
+
+.bag-5 .bag-strap {
+  background: #1a1a1a;
+  width: 90px;
+  height: 20px;
+}
+
+.bag-5 .bag-handle {
+  background: #1a1a1a;
+  width: 70px;
+  height: 10px;
+}
+
+.bag-5 .bag-hardware {
+  background: #c0c0c0;
+}
+
+.bag-6 {
+  background: linear-gradient(135deg, #d2b48c 0%, #bc9a6a 100%);
+}
+
+.bag-6 .bag-body {
+  background: #d2b48c;
+  width: 100px;
+  height: 120px;
+  border-radius: 15px;
+}
+
+.bag-6 .bag-strap {
+  background: #bc9a6a;
+  width: 80px;
+  height: 12px;
+}
+
+.bag-6 .bag-handle {
+  background: #bc9a6a;
+  width: 60px;
+  height: 8px;
+}
+
+.bag-6 .bag-hardware {
+  background: #8b4513;
+}
+
+/* Product Info */
+.product-info {
+  text-align: center;
+  padding: 0 10px;
+}
+
+.product-brand {
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: 'Arial', sans-serif;
+}
+
+.product-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8px;
+  line-height: 1.4;
+  font-family: 'Arial', sans-serif;
+}
+
+.product-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .editors-pick {
+    padding: 60px 15px;
+  }
+
+  .section-title {
+    font-size: 28px;
+    margin-bottom: 40px;
+  }
+
+  .product-card {
+    width: 240px;
+  }
+
+  .product-image {
+    height: 300px;
+  }
+
+  .nav-arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  .nav-arrow svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .nav-arrow-left {
+    left: -20px;
+  }
+
+  .nav-arrow-right {
+    right: -20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .editors-pick {
+    padding: 40px 10px;
+  }
+
+  .section-title {
+    font-size: 24px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+  }
+
+  .products-carousel {
+    gap: 20px;
+  }
+
+  .product-card {
+    width: 200px;
+  }
+
+  .product-image {
+    height: 250px;
+  }
+
+  .nav-arrow {
+    width: 35px;
+    height: 35px;
+  }
+
+  .nav-arrow svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .nav-arrow-left {
+    left: -17px;
+  }
+
+  .nav-arrow-right {
+    right: -17px;
+  }
+
+  .product-name {
+    font-size: 14px;
+  }
+
+  .product-price {
+    font-size: 16px;
+  }
+}

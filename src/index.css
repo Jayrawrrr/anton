@@ -11,3 +11,7 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Tailwind directives - placed after base so preflight remains disabled */
+@tailwind components;
+@tailwind utilities;

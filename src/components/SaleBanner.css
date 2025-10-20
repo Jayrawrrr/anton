@@ -1,0 +1,155 @@
+.sale-banner {
+  width: 100%;
+  background: #f5f5f5;
+  padding: 4px 20px;
+  margin-bottom: 0;
+}
+
+.banner-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Left side - Deal text */
+.deal-text {
+  flex: 1;
+  text-align: left;
+}
+
+.limited-time {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 8px 0;
+  font-family: 'Arial', sans-serif;
+  letter-spacing: 1px;
+}
+
+.deal-description {
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Center - Sale Logo */
+.sale-logo-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sale-logo {
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Right side - Shop buttons */
+.shop-buttons {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.shop-btn {
+  background: #f5f5f5;
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Arial', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  min-width: 140px;
+}
+
+.shop-btn:hover {
+  background: #333;
+  color: #f5f5f5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.shop-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .banner-content {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .deal-text {
+    text-align: center;
+  }
+
+  .shop-buttons {
+    align-items: center;
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .limited-time {
+    font-size: 24px;
+  }
+
+  .deal-description {
+    font-size: 14px;
+  }
+
+  .sale-logo {
+    max-width: 250px;
+  }
+
+  .shop-btn {
+    min-width: 120px;
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sale-banner {
+    padding: 30px 15px;
+  }
+
+  .limited-time {
+    font-size: 20px;
+  }
+
+  .deal-description {
+    font-size: 13px;
+  }
+
+  .sale-logo {
+    max-width: 200px;
+  }
+
+  .shop-buttons {
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .shop-btn {
+    width: 100%;
+    max-width: 200px;
+  }
+}

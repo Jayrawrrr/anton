@@ -1,0 +1,230 @@
+.hero {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-background {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background: linear-gradient(135deg, #d4a574 0%, #b8946f 50%, #a67c52 100%);
+  background-color: #d4a574;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.1);
+  pointer-events: none;
+}
+
+.hero-content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.models-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  height: 100%;
+  width: 100%;
+  max-width: 800px;
+}
+
+.model {
+  position: relative;
+  height: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.model-outfit {
+  position: relative;
+  width: 200px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Female Model Styles */
+.female-model .trench-coat {
+  width: 180px;
+  height: 280px;
+  background: linear-gradient(135deg, #f5f5dc 0%, #e8dcc0 100%);
+  border-radius: 20px 20px 0 0;
+  position: relative;
+  z-index: 2;
+}
+
+.female-model .shirt {
+  width: 140px;
+  height: 80px;
+  background: #fafafa;
+  border-radius: 10px;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 3;
+}
+
+.female-model .tote-bag {
+  width: 120px;
+  height: 80px;
+  background: #556b2f;
+  border-radius: 15px;
+  position: absolute;
+  bottom: 60px;
+  right: -20px;
+  z-index: 4;
+}
+
+.female-model .tote-bag::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 20px;
+  width: 80px;
+  height: 20px;
+  background: #333;
+  border-radius: 10px;
+}
+
+/* Male Model Styles */
+.male-model .bomber-jacket {
+  width: 160px;
+  height: 200px;
+  background: linear-gradient(135deg, #f8f8ff 0%, #f0f0f0 100%);
+  border-radius: 20px 20px 0 0;
+  position: relative;
+  z-index: 2;
+}
+
+.male-model .bomber-jacket::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: repeating-linear-gradient(
+    45deg,
+    #8b4513,
+    #8b4513 2px,
+    #f0f0f0 2px,
+    #f0f0f0 4px
+  );
+  border-radius: 20px 20px 0 0;
+}
+
+.male-model .shirt-striped {
+  width: 120px;
+  height: 60px;
+  background: repeating-linear-gradient(
+    90deg,
+    #f0f0f0,
+    #f0f0f0 5px,
+    #e0e0e0 5px,
+    #e0e0e0 10px
+  );
+  border-radius: 10px;
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  z-index: 3;
+}
+
+.male-model .pants {
+  width: 140px;
+  height: 200px;
+  background: #333;
+  border-radius: 0 0 20px 20px;
+  position: absolute;
+  top: 180px;
+  left: 10px;
+  z-index: 1;
+}
+
+.male-model .crossbody-bag {
+  width: 100px;
+  height: 60px;
+  background: #333;
+  border-radius: 15px;
+  position: absolute;
+  bottom: 80px;
+  right: -30px;
+  z-index: 4;
+}
+
+.male-model .crossbody-bag::before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: -20px;
+  width: 40px;
+  height: 2px;
+  background: #666;
+  transform: rotate(-45deg);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .models-container {
+    gap: 30px;
+  }
+  
+  .model-outfit {
+    width: 150px;
+    height: 300px;
+  }
+  
+  .female-model .trench-coat {
+    width: 140px;
+    height: 220px;
+  }
+  
+  .male-model .bomber-jacket {
+    width: 120px;
+    height: 160px;
+  }
+  
+  .male-model .pants {
+    width: 110px;
+    height: 160px;
+  }
+
+  .hero {
+    height: 100vh;
+    min-height: 100vh;
+  }
+  
+  .hero-image {
+    object-position: center;
+  }
+} 
